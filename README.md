@@ -3,7 +3,7 @@
 <a href="https://www.linkedin.com/in/eduardo-adriano-dev" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:eduardo.santos.itpro@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-Engenheiro de Software Pleno e Desenvolvedor Full-Stack.
+Engenheiro de Software Pleno e Desenvolvedor Full-Stack.<br>
 Construindo software de ponta a ponta, do back-end à interface, com IA aplicada.
 
 - 💼 Engenheiro de Software Pleno na **Bilion** (produto financeiro: checkout, pagamentos, recorrência e comissões)
@@ -30,5 +30,5 @@ Construindo software de ponta a ponta, do back-end à interface, com IA aplicada
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
 </p>

@@ -38,13 +38,6 @@ Construindo software de ponta a ponta, do back-end à interface, com IA aplicada
   <img src="https://skillicons.dev/icons?i=ts,js,html,css,nodejs,nestjs,react,nextjs,postgres,mysql,docker,aws,git,github,jest&theme=dark&perline=8" alt="Stack de tecnologias" />
 </p>
 
-### Atividade no GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eduardin-Dev&show_icons=true&theme=dark&count_private=true" alt="Estatísticas do GitHub" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardin-Dev&layout=compact&theme=dark" alt="Linguagens mais usadas" height="165"/>
-</p>
-
 ---
 
 <p align="center"><em>Aberto a oportunidades, projetos e boas conversas sobre tecnologia e IA aplicada.</em></p>

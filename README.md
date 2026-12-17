@@ -17,7 +17,10 @@ Construindo software de ponta a ponta, do back-end à interface, com IA aplicada
 ### Stack
 
 ◆ **LINGUAGENS**
-<br><kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd>
+<br><kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>SQL</kbd>
+
+◆ **MARCAÇÃO & ESTILO**
+<br><kbd>HTML</kbd> <kbd>CSS</kbd>
 
 ◆ **BACKEND**
 <br><kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>TypeORM</kbd> <kbd>REST APIs</kbd>

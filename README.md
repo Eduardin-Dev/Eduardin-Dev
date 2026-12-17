@@ -16,19 +16,41 @@ Construindo software de ponta a ponta, do back-end à interface, com IA aplicada
 
 ### Stack
 
+◆ **LINGUAGENS**
+<br><kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd>
+
+◆ **BACKEND**
+<br><kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>TypeORM</kbd> <kbd>REST APIs</kbd>
+
+◆ **FRONTEND**
+<br><kbd>React</kbd> <kbd>Next.js</kbd>
+
+◆ **BANCO DE DADOS E INFRA**
+<br><kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>Docker</kbd> <kbd>AWS</kbd>
+
+◆ **IA APLICADA**
+<br><kbd>Prompt Engineering</kbd> <kbd>Agentes de IA</kbd> <kbd>Automação com LLMs</kbd>
+
+◆ **FERRAMENTAS**
+<br><kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Jest/Vitest</kbd>
+
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" title="NestJS" alt="NestJS" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" title="PHP" alt="PHP" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title="C#" alt="C#" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,nodejs,nestjs,react,nextjs,postgres,mysql,docker,aws,git,github,jest&theme=dark&perline=8" alt="Stack de tecnologias" />
+</p>
+
+### Atividade no GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Eduardin-Dev&show_icons=true&theme=dark&count_private=true" alt="Estatísticas do GitHub" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardin-Dev&layout=compact&theme=dark" alt="Linguagens mais usadas" height="165"/>
+</p>
+
+---
+
+<p align="center"><em>Aberto a oportunidades, projetos e boas conversas sobre tecnologia e IA aplicada.</em></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/eduardo-adriano-dev">LinkedIn</a> ·
+  <a href="mailto:eduardo.santos.itpro@gmail.com">E-mail</a> ·
+  <a href="https://github.com/Eduardin-Dev?tab=repositories">Repositórios</a>
 </p>
